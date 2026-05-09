@@ -1,0 +1,15 @@
+[project]
+name = "home-credit-autoresearch"
+version = "0.1.0"
+description = "Autoresearch harness for Kaggle Home Credit Default Risk"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "lightgbm>=4.0",
+    "numpy>=2.0",
+    "pandas>=2.0",
+    "torch>=2.4",
+]
+
+[tool.uv]
+package = false

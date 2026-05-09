@@ -1,0 +1,14 @@
+__pycache__/
+.venv/
+.pytest_cache/
+*.pyc
+tmp*/
+.test_home_credit_*/
+scratch_check/
+py_scratch/
+.verify_home_credit/
+input/
+submission.csv
+checkpoint_pre_eval.pt
+run.log
+*.npz
